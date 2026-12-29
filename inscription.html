@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejoindre MEDIA MISSION</title>
+<meta name="description" content="Présentez votre candidature à MEDIA MISSION.">
+<meta name="theme-color" content="#173D70">
+<link rel="icon" href="assets/icons/icone-media-mission.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css?v=2">
+<link rel="stylesheet" href="css/animations.css">
+<script src="js/vendor/supabase.js" defer></script><script src="js/config.js" defer></script><script src="js/common.js" defer></script><script src="js/animations.js" defer></script><script src="js/validation.js" defer></script><script src="js/signup.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header"><div class="container header-inner">
+  <a class="brand " href="index.html" aria-label="MEDIA MISSION, accueil"><img src="assets/images/logo-icone.png" alt=""><span class="brand-text">MEDIA <b>MISSION</b></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir ou fermer le menu"><span></span><span></span><span></span></button>
+  <nav id="menu" class="nav" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a><a href="index.html#mission">Notre mission</a><a href="membres.html">Notre équipe</a><a href="inscription.html">Rejoindre l'équipe</a>
+    <a class="btn gold small" href="inscription.html">Rejoindre la mission</a>
+  </nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="container"><h1>Rejoindre MEDIA MISSION</h1><p>Présentez-vous, partagez vos compétences et faites-nous découvrir votre motivation à contribuer à cette mission.</p></div></section>
+<section class="section"><div class="container narrow">
+  <form id="signup" novalidate>
+    <p class="muted">Tous les champs sont obligatoires, sauf mention « facultatif ».</p>
+    <fieldset><legend>A. Informations personnelles</legend><div class="form-grid">
+      <div class="field"><label for="last_name">Nom</label><input id="last_name" name="last_name" type="text" autocomplete="family-name" maxlength="80" required><p class="error-text" data-error="last_name"></p></div>
+      <div class="field"><label for="first_name">Prénom</label><input id="first_name" name="first_name" type="text" autocomplete="given-name" maxlength="80" required><p class="error-text" data-error="first_name"></p></div>
+      <div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required><p class="error-text" data-error="email"></p></div>
+      <div class="field"><label for="whatsapp">Numéro WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" maxlength="25" placeholder="+229 …" required><p class="error-text" data-error="whatsapp"></p></div>
+      <div class="field"><label for="city">Ville de résidence</label><input id="city" name="city" type="text" autocomplete="address-level2" maxlength="100" required><p class="error-text" data-error="city"></p></div>
+    </div></fieldset>
+    <fieldset><legend>B. Domaines d'intervention</legend><p class="muted">Cochez tous ceux qui vous correspondent.</p><div id="domains" class="checks"></div><p class="error-text" data-error="domains"></p></fieldset>
+    <fieldset><legend>C. Parcours et expérience</legend><div class="field">
+      <label for="experience">Présentez brièvement votre parcours et votre expérience.</label>
+      <textarea id="experience" name="experience" rows="6" maxlength="500" required></textarea>
+      <p id="experience-count" class="counter">0/500 caractères</p><p class="error-text" data-error="experience"></p></div></fieldset>
+    <fieldset><legend>D. Motivation</legend><div class="field">
+      <label for="motivation">Pourquoi souhaitez-vous rejoindre MEDIA MISSION ?</label>
+      <textarea id="motivation" name="motivation" rows="2" maxlength="100" required></textarea>
+      <p id="motivation-count" class="counter">0/100 caractères</p><p class="error-text" data-error="motivation"></p></div></fieldset>
+    <fieldset><legend>E. Réseaux sociaux</legend><div class="form-grid">
+      <div class="field"><label for="linkedin">Profil LinkedIn (facultatif)</label><input id="linkedin" name="linkedin" type="url" inputmode="url" placeholder="https://www.linkedin.com/in/…"><p class="error-text" data-error="linkedin"></p></div>
+      <div class="field"><label for="facebook">Profil Facebook (facultatif)</label><input id="facebook" name="facebook" type="url" inputmode="url" placeholder="https://www.facebook.com/…"><p class="error-text" data-error="facebook"></p></div>
+    </div></fieldset>
+    <fieldset><legend>F. Consentement</legend>
+      <label class="check"><input type="checkbox" name="consent" required><span>J'accepte que les informations fournies soient utilisées par les responsables de MEDIA MISSION dans le cadre de la gestion des candidatures et de l'organisation de l'équipe. Si ma candidature est retenue, j'accepte que mon nom, mes domaines, mon parcours et mes liens sociaux soient publiés dans l'annuaire public.</span></label>
+      <p class="error-text" data-error="consent"></p></fieldset>
+    <div class="trap" aria-hidden="true"><label>Ne pas remplir<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p id="form-alert" class="alert" role="alert" hidden></p>
+    <button class="btn gold block" type="submit">Envoyer ma candidature</button>
+  </form>
+  <div id="success" class="card success" tabindex="-1" role="status" hidden>
+    <h2>Candidature envoyée</h2>
+    <p>Merci pour votre intérêt envers MEDIA MISSION ! Votre candidature a bien été enregistrée. Elle sera examinée par notre équipe.</p>
+    <a class="btn" href="index.html">Retour à l'accueil</a>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><div class="container footer-grid">
+  <div><a class="brand light" href="index.html" aria-label="MEDIA MISSION, accueil"><img class="full" src="assets/images/logo.png" alt=""></a></div>
+  <nav aria-label="Liens du pied de page"><h2>Navigation</h2><a href="index.html">Accueil</a><a href="index.html#mission">Notre mission</a><a href="membres.html">Notre équipe</a><a href="inscription.html">Rejoindre l'équipe</a><a href="connexion.html">Espace responsables</a></nav>
+  <div data-social-block><h2>Réseaux sociaux</h2><div class="social" data-social></div></div>
+</div><p class="container copyright">© <span data-year></span> MEDIA MISSION. Tous droits réservés. <span class="signature" data-signature>by Samuel Webcraft</span></p></footer>
+<noscript><p class="alert">JavaScript est nécessaire pour utiliser cette plateforme.</p></noscript>
+</body>
+</html>

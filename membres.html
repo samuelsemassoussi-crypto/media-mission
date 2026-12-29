@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notre équipe | MEDIA MISSION</title>
+<meta name="description" content="Découvrez les membres de MEDIA MISSION.">
+<meta name="theme-color" content="#173D70">
+<link rel="icon" href="assets/icons/icone-media-mission.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css?v=2">
+<link rel="stylesheet" href="css/animations.css">
+<script src="js/vendor/supabase.js" defer></script><script src="js/config.js" defer></script><script src="js/common.js" defer></script><script src="js/animations.js" defer></script><script src="js/members.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header"><div class="container header-inner">
+  <a class="brand " href="index.html" aria-label="MEDIA MISSION, accueil"><img src="assets/images/logo-icone.png" alt=""><span class="brand-text">MEDIA <b>MISSION</b></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir ou fermer le menu"><span></span><span></span><span></span></button>
+  <nav id="menu" class="nav" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a><a href="index.html#mission">Notre mission</a><a href="membres.html">Notre équipe</a><a href="inscription.html">Rejoindre l'équipe</a>
+    <a class="btn gold small" href="inscription.html">Rejoindre la mission</a>
+  </nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="container"><h1>Notre équipe</h1><p>Les personnes qui mettent leurs talents au service de la mission.</p></div></section>
+<section class="section"><div class="container">
+  <div class="filters">
+    <label>Rechercher par nom ou prénom<input id="search" type="search" autocomplete="off"></label>
+    <label>Domaine<select id="domain"><option value="">Tous les domaines</option></select></label>
+  </div>
+  <p id="count" class="muted" aria-live="polite"></p>
+  <p id="members-state" class="state" role="status"></p>
+  <p class="center"><button id="retry" class="btn" type="button" hidden>Réessayer</button></p>
+  <div id="members" class="grid three"></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container footer-grid">
+  <div><a class="brand light" href="index.html" aria-label="MEDIA MISSION, accueil"><img class="full" src="assets/images/logo.png" alt=""></a></div>
+  <nav aria-label="Liens du pied de page"><h2>Navigation</h2><a href="index.html">Accueil</a><a href="index.html#mission">Notre mission</a><a href="membres.html">Notre équipe</a><a href="inscription.html">Rejoindre l'équipe</a><a href="connexion.html">Espace responsables</a></nav>
+  <div data-social-block><h2>Réseaux sociaux</h2><div class="social" data-social></div></div>
+</div><p class="container copyright">© <span data-year></span> MEDIA MISSION. Tous droits réservés. <span class="signature" data-signature>by Samuel Webcraft</span></p></footer>
+<noscript><p class="alert">JavaScript est nécessaire pour utiliser cette plateforme.</p></noscript>
+</body>
+</html>
